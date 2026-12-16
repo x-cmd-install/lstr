@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 6077328,
       "digest": "sha256:05995085f64d8402f5e863eba8d4f7aa710a375d7fec25bd5e2fd9c38a90772a",
-      "download_count": 85,
+      "download_count": 88,
       "created_at": "2026-07-14T01:06:10Z",
       "updated_at": "2026-07-14T01:06:10Z",
       "browser_download_url": "https://github.com/bgreenwell/lstr/releases/download/v0.4.0/lstr-aarch64-apple-darwin-update"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 885328,
       "digest": "sha256:9d6fce9723c073c408ce038d7b74b3e4547cd60fbb37cd58bf5e8f1783be4f6c",
-      "download_count": 64,
+      "download_count": 65,
       "created_at": "2026-07-14T01:06:10Z",
       "updated_at": "2026-07-14T01:06:10Z",
       "browser_download_url": "https://github.com/bgreenwell/lstr/releases/download/v0.4.0/lstr-aarch64-apple-darwin.tar.xz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 100,
       "digest": "sha256:8bcb0796832d05275ffa1650ba06961ae55fb86ccb9872dd308677ec42589d95",
-      "download_count": 77,
+      "download_count": 78,
       "created_at": "2026-07-14T01:06:10Z",
       "updated_at": "2026-07-14T01:06:10Z",
       "browser_download_url": "https://github.com/bgreenwell/lstr/releases/download/v0.4.0/lstr-aarch64-apple-darwin.tar.xz.sha256"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 4924848,
       "digest": "sha256:f78035d79dca8944cc5bb0dadd4743856c28e61ec9814dfad890efafdd852cfe",
-      "download_count": 74,
+      "download_count": 76,
       "created_at": "2026-07-14T01:06:10Z",
       "updated_at": "2026-07-14T01:06:10Z",
       "browser_download_url": "https://github.com/bgreenwell/lstr/releases/download/v0.4.0/lstr-aarch64-unknown-linux-gnu-update"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 105,
       "digest": "sha256:caa325f94cb0803f04b83754d2a45092e8e020c9237e3de67f4a330bc779a056",
-      "download_count": 75,
+      "download_count": 76,
       "created_at": "2026-07-14T01:06:10Z",
       "updated_at": "2026-07-14T01:06:10Z",
       "browser_download_url": "https://github.com/bgreenwell/lstr/releases/download/v0.4.0/lstr-aarch64-unknown-linux-gnu.tar.xz.sha256"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 6290864,
       "digest": "sha256:d856c0326d97bce2b40dedb82a92edab30578a062b57deb908990a1335b64cba",
-      "download_count": 74,
+      "download_count": 76,
       "created_at": "2026-07-14T01:06:10Z",
       "updated_at": "2026-07-14T01:06:11Z",
       "browser_download_url": "https://github.com/bgreenwell/lstr/releases/download/v0.4.0/lstr-x86_64-apple-darwin-update"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 1062024,
       "digest": "sha256:6bbf8ded91aef271cf63245fb8a65a1040164218211491d44cea2ecdf7e6280d",
-      "download_count": 35,
+      "download_count": 36,
       "created_at": "2026-07-14T01:06:10Z",
       "updated_at": "2026-07-14T01:06:11Z",
       "browser_download_url": "https://github.com/bgreenwell/lstr/releases/download/v0.4.0/lstr-x86_64-apple-darwin.tar.xz"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 1990656,
       "digest": "sha256:4f0d52c72e4bae8194108f55df0a6e2e4d3302d61fc80f0ec6d2a78bfd139f38",
-      "download_count": 820,
+      "download_count": 825,
       "created_at": "2026-07-14T01:06:11Z",
       "updated_at": "2026-07-14T01:06:11Z",
       "browser_download_url": "https://github.com/bgreenwell/lstr/releases/download/v0.4.0/lstr-x86_64-pc-windows-msvc.msi"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 6912576,
       "digest": "sha256:0a1fae2d4323f45068fcc5d731baf8a544c4cd59de52e6d17479afc97a59d5c4",
-      "download_count": 65,
+      "download_count": 68,
       "created_at": "2026-07-14T01:06:11Z",
       "updated_at": "2026-07-14T01:06:12Z",
       "browser_download_url": "https://github.com/bgreenwell/lstr/releases/download/v0.4.0/lstr-x86_64-unknown-linux-gnu-update"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 1120668,
       "digest": "sha256:748b78f0c10996cfc3e0b6a49242d4e318313ff4e15b5ddf4bfa630b078bf898",
-      "download_count": 243,
+      "download_count": 244,
       "created_at": "2026-07-14T01:06:11Z",
       "updated_at": "2026-07-14T01:06:11Z",
       "browser_download_url": "https://github.com/bgreenwell/lstr/releases/download/v0.4.0/lstr-x86_64-unknown-linux-gnu.tar.xz"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 7074176,
       "digest": "sha256:53615a4848b221af446edf46b40bc1980dbd8d7a3db3760c84b843ab39544282",
-      "download_count": 88,
+      "download_count": 90,
       "created_at": "2026-07-14T01:06:11Z",
       "updated_at": "2026-07-14T01:06:12Z",
       "browser_download_url": "https://github.com/bgreenwell/lstr/releases/download/v0.4.0/lstr-x86_64-unknown-linux-musl-update"
