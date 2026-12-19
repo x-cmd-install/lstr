@@ -1,3 +1,29 @@
+- repo: homebrew
+  srcname: lstr
+  visiblename: lstr
+  version: 0.4.0
+  origversion: null
+  status: newest
+  summary: Fast, minimalist directory tree viewer
+- repo: homebrew
+  srcname: lstr
+  visiblename: lstr
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Fast, minimalist directory tree viewer
+- repo: nix_stable_25_11
+  srcname: lstr
+  visiblename: lstr
+  version: 0.2.1
+  origversion: null
+  status: outdated
+  summary: Fast, minimalist directory tree viewer written in Rust
+  maintainers:
+    - justin@restivo.me
+    - philip.taron@gmail.com
+  licenses:
+    - MIT
 - repo: aur
   srcname: lstr
   binname: lstr
@@ -39,28 +65,14 @@
   binname: lstr
   visiblename: devel/lstr
   version: 0.4.0
-  origversion: 0.4.0_2
+  origversion: 0.4.0_3
   status: newest
   summary: Fast, minimalist directory tree viewer
   maintainers:
     - sunpoet@freebsd.org
   categories:
     - devel
-- repo: homebrew
-  srcname: lstr
-  visiblename: lstr
-  version: 0.4.0
-  origversion: null
-  status: newest
-  summary: Fast, minimalist directory tree viewer
-- repo: homebrew
-  srcname: lstr
-  visiblename: lstr
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Fast, minimalist directory tree viewer
-- repo: nix_stable_25_11
+- repo: nix_stable_26_05
   srcname: lstr
   visiblename: lstr
   version: 0.2.1
@@ -72,12 +84,12 @@
     - philip.taron@gmail.com
   licenses:
     - MIT
-- repo: nix_stable_26_05
+- repo: nix_stable_26_11
   srcname: lstr
   visiblename: lstr
-  version: 0.2.1
+  version: 0.4.0
   origversion: null
-  status: outdated
+  status: newest
   summary: Fast, minimalist directory tree viewer written in Rust
   maintainers:
     - justin@restivo.me
